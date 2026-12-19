@@ -1,5 +1,9 @@
 # approxOT
 
+## Changes in Version 1.3.1
+### Minor Improvements and Bug fixes
+* Changing maintainer email
+
 ## Changes in Version 1.3
 ### Major changes
 * Added OpenMP support for the Sinkhorn algorithm. The log-scale Sinkhorn updates were also rewritten to avoid N×M temporary matrices, giving roughly a 1.4× speedup even on a single thread.
