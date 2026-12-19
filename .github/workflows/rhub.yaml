@@ -56,6 +56,21 @@ jobs:
         with:
           token: ${{ secrets.RHUB_TOKEN }}
           job-config: ${{ matrix.config.job-config }}
+      # Some R-hub containers (e.g. ASAN) lack xz, which RcppCGAL's
+      # configure needs to unpack its bundled .tar.xz via system tar.
+      - name: Install xz
+        shell: bash
+        run: |
+          if command -v xz >/dev/null; then exit 0; fi
+          if command -v apt-get >/dev/null; then
+            apt-get update && apt-get install -y xz-utils
+          elif command -v dnf >/dev/null; then
+            dnf install -y xz
+          elif command -v yum >/dev/null; then
+            yum install -y xz
+          elif command -v zypper >/dev/null; then
+            zypper --non-interactive install xz
+          fi
       - uses: r-hub/actions/setup-deps@v1
         with:
           token: ${{ secrets.RHUB_TOKEN }}
