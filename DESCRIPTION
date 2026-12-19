@@ -1,12 +1,12 @@
 Package: approxOT
 Type: Package
 Title: Approximate and Exact Optimal Transport Methods
-Version: 1.3.0.9000
-Date: 2026-10-14
+Version: 1.3.1
+Date: 2026-12-19
 Authors@R: 
     c(person("Eric", "Dunipace", 
         role = c("aut", "cre"),
-        email = "edunipace@mail.harvard.edu",
+        email = "edunipace@post.harvard.edu",
         comment = c(ORCID = "0000-0001-8909-213X")),
     person(given = "Andrew",
         family = "Johnson",
@@ -34,7 +34,7 @@ Authors@R:
         role = "ctb", 
         comment = "'network simplex' algorithm adapted from their code")
         )
-Maintainer: Eric Dunipace <edunipace@mail.harvard.edu>
+Maintainer: Eric Dunipace <edunipace@post.harvard.edu>
 Description: R and C++ functions to perform exact and 
   approximate optimal transport. All C++ methods can be linked 
   to other R packages via their header files. 

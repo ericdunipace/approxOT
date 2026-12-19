@@ -1,7 +1,8 @@
-# approxOT (development version)
+# approxOT
 
-## Changes so far in development
-* None
+## Changes in Version 1.3.1
+### Minor Improvements and Bug fixes
+* Changing maintainer email
 
 ## Changes in Version 1.3
 ### Major changes
